@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, Arial, sans-serif;
+  background: lightblue;
+}
+
+.container {
+  background: white;
+  padding: 50px 80px;
+  border-radius: 16px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.titulo {
+  font-size: 3rem;
+  margin: 0;
+}
